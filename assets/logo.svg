@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="40" viewBox="0 0 210 40" fill="none">
+  <!-- hi-vis tile with a haul truck in side view -->
+  <rect x="0" y="4" width="32" height="32" rx="3" fill="#F2C200"/>
+  <path d="M5 24.5h14.5V15h-3.2l-2.3 3.6H5z" fill="#1B2022"/>
+  <path d="M19.5 18.5h6.2l2.3 3.4v2.6h-8.5z" fill="#1B2022"/>
+  <circle cx="11" cy="26.5" r="2.6" fill="#1B2022" stroke="#F2C200" stroke-width="1.2"/>
+  <circle cx="23.5" cy="26.5" r="2.6" fill="#1B2022" stroke="#F2C200" stroke-width="1.2"/>
+  <text x="42" y="19" font-family="'Barlow Condensed', 'Arial Narrow', Arial, sans-serif" font-size="19" font-weight="600" fill="#FFFFFF">Mine Dispatch</text>
+  <text x="42" y="33" font-family="'Barlow', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#98A4A5">Truck dispatch control</text>
+</svg>

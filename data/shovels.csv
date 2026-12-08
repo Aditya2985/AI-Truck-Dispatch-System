@@ -1,0 +1,4 @@
+shovel_id,loading_rate,queue,status,location_x,location_y
+S01,250.0,2,Available,70.0,30.0
+S02,300.0,1,Available,80.0,60.0
+S03,220.0,4,Available,55.0,75.0

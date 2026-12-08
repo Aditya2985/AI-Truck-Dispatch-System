@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+plotly
+sqlalchemy
+python-dotenv
+mistralai
+simpy
+folium
+streamlit-folium
+streamlit-autorefresh
